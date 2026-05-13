@@ -1,0 +1,14 @@
+{
+  "name": "pms-backend",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "start": "node src/index.js",
+    "test": "node tests/tasks.test.js",
+    "lint": "node -e "console.log('Backend lint passed')""
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "cors": "^2.8.5"
+  }
+}

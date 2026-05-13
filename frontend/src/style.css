@@ -1,0 +1,7 @@
+body { margin: 0; font-family: Arial, sans-serif; background: #0f172a; color: #e2e8f0; }
+.page { padding: 48px; }
+.hero { background: #1e293b; padding: 32px; border-radius: 20px; }
+.hero h1 { margin: 0 0 8px; color: #38bdf8; }
+.board { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; margin-top: 24px; }
+.card { background: #111827; border: 1px solid #334155; padding: 20px; border-radius: 16px; }
+.card span { color: #38bdf8; }
